@@ -14,7 +14,7 @@ window.APP_CONFIG = {
 
   // Paket langganan. requests: Infinity = tanpa batas
   plans: [
-    { id: "free", name: "Free", price: 0, requests: 300, custom: false },
+    { id: "free", name: "Free", price: 0, requests: 300, custom: false, maxKeys: 1 },
     { id: "pro", name: "Pro", price: 7000, requests: 1000, custom: true, maxKeys: 3 },
     { id: "max", name: "Max", price: 30000, requests: 5000, custom: true, maxKeys: 3 },
     { id: "ultimate", name: "Ultimate", price: 50000, requests: Infinity, custom: true, maxKeys: 5 }
